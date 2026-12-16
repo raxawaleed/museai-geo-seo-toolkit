@@ -1,0 +1,16 @@
+# Your Brand Name
+
+> Short one-line summary of what your site or product does and who it serves.
+
+## Core Documentation
+- [Getting Started](https://yourdomain.com/docs/getting-started): Setup steps and core workflow overview.
+- [Pricing & Plans](https://yourdomain.com/pricing): Current tiers, limits, and billing details.
+- [API Reference](https://yourdomain.com/docs/api): Authentication, endpoints, and response schemas.
+
+## Flagship Guides
+- [Technical Guide One](https://yourdomain.com/blog/guide-one): Concise description of the primary problem solved.
+- [Technical Guide Two](https://yourdomain.com/blog/guide-two): Concise description of implementation details.
+
+## Optional
+- [Privacy Policy](https://yourdomain.com/privacy): Data handling and retention rules.
+- [Contact Support](https://yourdomain.com/contact): Official support channels.

@@ -1,0 +1,39 @@
+# Sample robots.txt: Allow Search Citations, Block Model Training Scrapers
+# Test your exact paths using: https://museaiseotools.com/tool/ai-bot-robots-checker
+
+User-agent: *
+Allow: /
+
+# --- AI Search & Real-Time Citation Bots (Allowed) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# --- AI Model Training & Bulk Scraping Bots (Blocked) ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://yourdomain.com/sitemap.xml
