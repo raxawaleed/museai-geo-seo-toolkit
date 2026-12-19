@@ -46,3 +46,15 @@ Available in English (`en`), French (`fr`), German (`de`), Spanish (`es`), Portu
 1. Copy [`templates/llms.txt`](./templates/llms.txt) or generate yours visually via [LLMs.txt Generator & Validator](https://museaiseotools.com/tool/llms-txt-generator), then upload to `https://yourdomain.com/llms.txt`.
 2. Test your existing `robots.txt` against 10 AI crawlers using the [AI Bot Robots.txt Checker](https://museaiseotools.com/tool/ai-bot-robots-checker) before deploying [`templates/robots-ai-search-friendly.txt`](./templates/robots-ai-search-friendly.txt).
 3. Inspect any live page with [MuseAI SEO Analyzer](https://chromewebstore.google.com/detail/museai-seo-analyzer/ibpbpbdjnpdeggkjegahpcbiafikfood).
+
+---
+
+## Verified Public Listings & Articles
+
+- **Product Hunt:** [MuseAI SEO Tools on Product Hunt](https://www.producthunt.com/products/museai-seo-tools)
+- **Dev.to Technical Breakdown:** [How We Built a 30.8 KiB Client-Side SEO & AI Search (GEO) Chrome Extension + 76 Browser Tools](https://dev.to/raxawaleed/how-we-built-a-308-kib-client-side-seo-ai-search-geo-chrome-extension-76-browser-tools-1mjk)
+- **F6S Startup Profile:** [MuseAI SEO Tools on F6S](https://www.f6s.com/museai-seo-tools)
+- **AI Agents Info:** [MuseAI SEO Tools Directory Page](https://www.aiagentsinfo.com/directory/museai-seo-tools)
+- **SaaSHub:** [MuseAI SEO Tools on SaaSHub](https://www.saashub.com/museai-seo-tools)
+- **Chrome-Stats:** [MuseAI SEO Analyzer Stats & Safety](https://chrome-stats.com/d/ibpbpbdjnpdeggkjegahpcbiafikfood)
+- **Live `/llms.txt`:** [https://museaiseotools.com/llms.txt](https://museaiseotools.com/llms.txt)
